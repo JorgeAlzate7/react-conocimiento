@@ -1,0 +1,141 @@
+/* Estilo general */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+
+/* Encabezado */
+header {
+  background: linear-gradient(135deg, #0d6efd, #003b95);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+
+/* Menú de navegación */
+nav {
+  background-color: #222;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+
+/* Link activo */
+nav a.active {
+  background-color: #0d6efd;
+  color: white;
+}
+
+
+/* Efecto al pasar mouse */
+nav a:hover {
+  background-color: #444;
+}
+
+
+/* Contenido principal */
+main {
+  width: 85%;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+h2 {
+  color: #0d6efd;
+  text-align: center;
+}
+
+
+/* Tarjetas de cursos */
+.tarjeta {
+  background: white;
+  border-left: 6px solid #0d6efd;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+
+.tarjeta h3 {
+  color: #003b95;
+  margin-bottom: 10px;
+}
+
+
+.tarjeta p {
+  color: #555;
+}
+
+
+/* Botones */
+button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+button:hover {
+  background-color: #003b95;
+}
+
+
+/* Diseño responsive */
+@media(max-width:700px){
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  main {
+    width: 95%;
+  }
+
+  .tarjeta {
+    width: 100%;
+  }
+
+}
